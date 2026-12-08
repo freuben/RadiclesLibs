@@ -1,1 +1,21 @@
-[ [ 'nnt', "NN filter direct - RAVE timbre transfer" ], [ 'nnts', "NN filter (stereo) direct - RAVE timbre transfer direct" ], [ 'nnt4D', "NN filter 4 dimensions - RAVE timbre transfer" ], [ 'nnt8D', "NN filter 8 dimensions - RAVE timbre transfer" ], [ 'nntvg', "NN filter with volume gate - RAVE timbre transfer" ], [ 'nntvgs', "NN filter (stereo) with volume gate - RAVE timbre transfer" ], [ 'nntng', "NN filter with noise gate - RAVE timbre transfer" ], [ 'nntngs', "NN filter (stereo) with noise gate - RAVE timbre transfer" ], [ 'nnt2ch', "NN filter direct 2 channels - RAVE timbre transfer" ], [ 'nnprior8D', "NN filter 8 dimensions - RAVE timbre transfer" ], [ 'nnpriorCC_8D', "NN filter 8 dimensions - RAVE timbre transfer" ], [ 'nntImprov', "NN filter 8 dimensions - RAVE timbre transfer" ], [ 'nntImprovOld', "NN filter 8 dimensions - RAVE timbre transfer" ], [ 'nntImprov2', "NN filter 8 dimensions - RAVE timbre transfer" ], [ 'afterImprov', "NN filter - AFTER with in-tracks9-10" ], [ 'afterImprov2', "NN filter - AFTER-stereo with in-tracks9-10" ], [ 'nntImprov64', "NN filter 8 dimensions - MusLat timbre transfer" ] ]
+[
+{ ['nnt', "NN filter direct - RAVE timbre transfer"] }.value,
+{ ['nnts', "NN filter (stereo) direct - RAVE timbre transfer direct"] }.value,
+{ ['nnt4D', "NN filter 4 dimensions - RAVE timbre transfer"] }.value,
+{ ['nnt8D', "NN filter 8 dimensions - RAVE timbre transfer"] }.value,
+{ ['nntvg', "NN filter with volume gate - RAVE timbre transfer"] }.value,
+{ ['nntvgs', "NN filter (stereo) with volume gate - RAVE timbre transfer"] }.value,
+{ ['nntng', "NN filter with noise gate - RAVE timbre transfer"] }.value,
+{ ['nntngs', "NN filter (stereo) with noise gate - RAVE timbre transfer"] }.value,
+{ ['nnt2ch', "NN filter direct 2 channels - RAVE timbre transfer"] }.value,
+{ ['nnprior8D', "NN filter 8 dimensions - RAVE timbre transfer"] }.value,
+{ ['nnpriorCC_8D', "NN filter 8 dimensions - RAVE timbre transfer"] }.value,
+{ ['nntImprov', "NN filter 8 dimensions - RAVE timbre transfer"] }.value,
+{ ['nntImprovOld', "NN filter 8 dimensions - RAVE timbre transfer"] }.value,
+{ ['nntImprov2', "NN filter 8 dimensions - RAVE timbre transfer"] }.value,
+{ ['afterImprov', "NN filter - AFTER with in-tracks9-10"] }.value,
+{ ['afterImprov2', "NN filter - AFTER-stereo with in-tracks9-10"] }.value,
+{ ['nntImprov64', "NN filter 8 dimensions - MusLat timbre transfer"] }.value,
+{ ['afterImprovLag', "NN filter - AFTER with in-tracks9-10, sig controls as arguments (lags, presets)"] }.value,
+{ ['afterImprovLag2', "NN filter - AFTER-stereo with in-tracks9-10, sig controls as arguments (lags, presets)"] }.value
+]
